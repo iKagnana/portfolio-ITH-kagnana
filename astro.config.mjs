@@ -9,6 +9,9 @@ export default defineConfig({
   integrations: [react(), tailwind({ applyBaseStyles: false })],
   output: "static",
   vite: {
+    server: {
+      allowedHosts: ["sb-1m5z4u6nh84n.vercel.run"],
+    },
     resolve: {
       alias: {
         "@": path.resolve("./src"),

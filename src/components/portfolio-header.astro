@@ -1,21 +1,5 @@
 ---
-// Import the React component
 import { NavigationMenu } from "./navigation-menu";
 ---
 
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <title>Kagnana ITH Portfolio</title>
-  </head>
-  <body>
-    <!-- client:load ensures the state/clicks work right on page load -->
-    <NavigationMenu client:load />
-
-    <main>
-      <slot />
-    </main>
-  </body>
-</html>
+<NavigationMenu client:load />

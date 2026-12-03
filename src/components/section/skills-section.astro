@@ -41,7 +41,7 @@ const skillCategories = [
   <div class="mx-auto max-w-6xl">
     <div class="mb-14 grid gap-5 md:grid-cols-[1fr_1.2fr] md:items-end">
       <div>
-        <p class="mb-3 font-mono text-xs uppercase tracking-[0.25em] text-primary/60">Toolkit</p>
+        <p class="mb-3 font-mono text-sm uppercase tracking-[0.25em] text-muted-foreground">Toolkit</p>
         <h2 class="text-4xl font-bold tracking-tight md:text-5xl">Skills</h2>
       </div>
       <p class="max-w-xl text-sm leading-7 text-muted-foreground">A practical toolkit spanning product interfaces, software systems, and the habits that make collaboration work.</p>
@@ -55,7 +55,7 @@ const skillCategories = [
           </div>
           <div class="flex flex-wrap gap-2">
             {category.skills.map((skill) => (
-              <span class="border border-border px-3 py-1 font-mono text-xs text-muted-foreground transition-colors hover:border-primary hover:text-primary">{skill}</span>
+              <span class="border border-border px-3 py-1 font-mono text-sm text-muted-foreground transition-colors hover:border-primary hover:text-primary">{skill}</span>
             ))}
           </div>
         </article>
