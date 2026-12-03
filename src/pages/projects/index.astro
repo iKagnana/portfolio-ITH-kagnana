@@ -11,11 +11,11 @@ const projectsWithImages = projects.map((project) => ({
 }));
 ---
 
-<Layout title="Tous les projets - Portfolio">
+<Layout title="Projects - Kagnana ITH">
   <main>
     <!-- Projects Section -->
-    <section class="py-20 px-6">
-      <div class="container mx-auto">
+    <section class="px-4 py-16 md:px-8 lg:px-16">
+      <div class="mx-auto max-w-6xl">
         <div class="mb-12">
           <a href="/" class="text-primary hover:underline mb-4 inline-block">
             ← Go back
@@ -29,7 +29,7 @@ const projectsWithImages = projects.map((project) => ({
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {
             projectsWithImages.map((project) => (
-              <ProjectCard {...project} client:load />
+              <ProjectCard {...project} />
             ))
           }
         </div>

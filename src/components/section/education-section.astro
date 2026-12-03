@@ -19,7 +19,7 @@ const education = [
   <div class="mx-auto max-w-6xl">
     <div class="mb-14 grid gap-5 md:grid-cols-[1fr_1.2fr] md:items-end">
       <div>
-        <p class="mb-3 font-mono text-xs uppercase tracking-[0.25em] text-primary/60">02 / Foundation</p>
+        <p class="mb-3 font-mono text-sm uppercase tracking-[0.25em] text-muted-foreground">02 / Foundation</p>
         <h2 class="text-4xl font-bold tracking-tight md:text-5xl">Education</h2>
       </div>
       <p class="max-w-xl text-sm leading-7 text-muted-foreground">The ideas, disciplines, and habits that continue to inform how I approach every project.</p>
@@ -29,7 +29,7 @@ const education = [
       {education.map((item, index) => (
         <article class="group rounded-xl border border-border bg-card p-7 transition-colors hover:border-primary md:p-9">
           <div class="mb-12 flex items-center justify-between">
-            <span class="font-mono text-xs uppercase tracking-wider text-muted-foreground">{item.period}</span>
+            <span class="font-mono text-sm uppercase tracking-wider text-muted-foreground">{item.period}</span>
             <span class="font-mono text-xs text-primary/50">0{index + 1}</span>
           </div>
           <h3 class="max-w-md text-2xl font-semibold leading-tight tracking-tight group-hover:text-primary">{item.degree}</h3>

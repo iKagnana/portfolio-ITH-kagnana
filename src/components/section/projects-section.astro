@@ -9,7 +9,7 @@ import { projects } from "../../datas/projects";
   <div class="mx-auto max-w-6xl">
     <div class="mb-14 flex flex-wrap items-end justify-between gap-5">
       <div>
-        <p class="mb-3 font-mono text-xs uppercase tracking-[0.25em] text-primary/60">Selected work</p>
+        <p class="mb-3 font-mono text-sm uppercase tracking-[0.25em] text-muted-foreground">Selected work</p>
         <h2 class="text-4xl font-bold tracking-tight md:text-5xl">Projects</h2>
       </div>
       <a
@@ -22,7 +22,7 @@ import { projects } from "../../datas/projects";
     </div>
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
       {
-        projects.map((project) => {
+        projects.slice(0, 3).map((project) => {
           const images = getProjectImages(project.title);
           return <ProjectCard {...project} images={images} />;
         })

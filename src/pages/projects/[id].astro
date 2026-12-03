@@ -52,7 +52,8 @@ const projectData = {
             ← Go back to projects
           </a>
 
-          <h1 class="text-5xl font-bold mb-4">{projectData.title}</h1>
+          <h1 class="mb-4 text-4xl font-bold text-foreground md:text-5xl">{projectData.title}</h1>
+          <div class="mb-6 h-1 w-20 rounded-full bg-primary"></div>
 
           <div class="flex items-center gap-4 text-muted-foreground mb-6">
             <div class="flex items-center gap-2">
@@ -83,7 +84,7 @@ const projectData = {
           <div class="flex flex-wrap gap-2 mb-6">
             {
               projectData.tags.map((tag) => (
-                <span class="inline-flex items-center justify-center rounded-md border px-2 py-0.5 text-xs font-medium border-transparent bg-secondary text-primary">
+                <span class="inline-flex items-center justify-center rounded-md border px-2 py-1 text-sm font-medium border-transparent bg-secondary text-primary">
                   {tag}
                 </span>
               ))
@@ -101,7 +102,7 @@ const projectData = {
             (projectData.links.github ||
               projectData.links.demo ||
               projectData.links.swagger) && (
-              <div class="flex gap-4 mb-12">
+              <div class="mb-12 flex flex-wrap gap-4">
                 {projectData.links.github &&
                   projectData.links.github !== "#" && (
                     <a
@@ -206,12 +207,12 @@ const projectData = {
           </div>
 
           <div>
-            <div class="bg-muted/50 p-6 rounded-lg sticky top-6">
+            <div class="sticky top-28 rounded-xl border border-border bg-card p-6 text-card-foreground">
               <h3 class="font-semibold mb-4">Used technologies</h3>
               <div class="flex flex-wrap gap-2">
                 {
                   projectData.technologies.map((tech) => (
-                    <span class="inline-flex items-center justify-center rounded-md border px-2 py-0.5 text-xs font-medium text-foreground hover:bg-accent hover:text-accent-foreground">
+                    <span class="inline-flex items-center justify-center rounded-md border px-2 py-1 text-sm font-medium text-foreground hover:bg-accent hover:text-accent-foreground">
                       {tech}
                     </span>
                   ))

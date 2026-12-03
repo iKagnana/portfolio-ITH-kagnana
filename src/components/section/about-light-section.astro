@@ -1,98 +1,30 @@
 ---
-const values = [
-  {
-    icon: `/icons/flame.svg`,
-    label: "Ambition",
-  },
-  {
-    icon: `/icons/lightbulb.svg`,
-    label: "Curiosity",
-  },
-  {
-    icon: `/icons/sparkles.svg`,
-    label: "Creativity",
-  },
-  {
-    icon: `/icons/diameter.svg`,
-    label: "Simplicity",
-  },
-];
 ---
 
-<section id="about" class="py-20 px-6">
-  <div class="container w-full mx-auto">
-    <h2 class="text-4xl font-bold text-center mb-8">WHO AM I ?</h2>
-
-    <p
-      class="mx-auto mb-10 max-w-3xl text-center leading-relaxed text-muted-foreground"
-    >
-      I am an iOS developer and a Computer Science student based in Lyon,
-      France. I have a deep passion for building innovative applications and
-      collaborating with people worldwide. To become a more versatile and
-      autonomous engineer, I am currently diving into DevOps, DevSecOps, and
-      infrastructure security—bridging the gap between creative development and
-      robust, secure deployments.
-    </p>
-
-    <div class="mx-auto mb-12 grid max-w-3xl gap-4 sm:grid-cols-2">
-      <div
-        class="rounded-lg border border-border bg-background p-5 text-left shadow-sm"
-      >
-        <p
-          class="mb-2 font-mono text-xs uppercase tracking-wider text-primary/60"
-        >
-          Current position
-        </p>
-        <p class="font-semibold text-foreground">iOS Developer</p>
+<section id="about" class="border-t border-border px-4 py-20 md:px-8 lg:px-16">
+  <div class="mx-auto max-w-6xl">
+    <div class="mb-10 grid gap-5 md:grid-cols-[1fr_1.2fr] md:items-end">
+      <div>
+        <p class="mb-3 font-mono text-sm uppercase tracking-wider text-muted-foreground">A little about me</p>
+        <h2 class="text-4xl font-bold tracking-tight md:text-5xl">Building with curiosity.</h2>
+      </div>
+      <p class="max-w-xl text-base leading-relaxed text-muted-foreground">I’m an iOS developer and computer science student who enjoys turning ideas into useful applications. I’m also exploring DevOps, DevSecOps, and infrastructure security to build more robust software.</p>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div class="rounded-xl border border-border bg-card p-6">
+        <p class="mb-2 font-mono text-sm uppercase tracking-wider text-muted-foreground">Current position</p>
+        <p class="font-semibold">iOS Developer</p>
         <p class="mt-1 text-sm text-muted-foreground">WIMOVA · Lyon, France</p>
       </div>
-      <div
-        class="rounded-lg border border-border bg-background p-5 text-left shadow-sm"
-      >
-        <p
-          class="mb-2 font-mono text-xs uppercase tracking-wider text-primary/60"
-        >
-          Current education
-        </p>
-        <p class="font-semibold text-foreground">
-          Engineering degree in Computer Science
-        </p>
-        <p class="mt-1 text-sm text-muted-foreground">
-          CESI · Cybersecurity track
-        </p>
+      <div class="rounded-xl border border-border bg-card p-6">
+        <p class="mb-2 font-mono text-sm uppercase tracking-wider text-muted-foreground">Current education</p>
+        <p class="font-semibold">Engineering degree in Computer Science</p>
+        <p class="mt-1 text-sm text-muted-foreground">CESI · Cybersecurity track</p>
       </div>
     </div>
-
-    <div class="flex justify-center gap-4 mb-12">
-      <a
-        href="/resume.pdf"
-        class="inline-flex items-center bg-primary hover:bg-primary/90 text-white font-medium rounded-md px-4 py-2 flex-wrap justify-center"
-      >
-        View Resume
-      </a>
-      <a
-        href="/profile"
-        class="inline-flex items-center border border-primary text-primary hover:bg-primary/10 bg-transparent font-medium rounded-md px-4 py-2"
-      >
-        View my detailed profile
-      </a>
-    </div>
-
-    <div class="bg-secondary py-12 rounded-lg">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 px-6">
-        {
-          values.map((value) => (
-            <div class="bg-background p-6 flex flex-col items-center justify-center gap-3 border-0 shadow-sm rounded-lg">
-              <img
-                src={value.icon}
-                alt={`${value.label} icon`}
-                class="h-8 w-8"
-              />
-              <span class="text-sm font-medium">{value.label}</span>
-            </div>
-          ))
-        }
-      </div>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="/profile" class="rounded-md border border-border bg-card px-5 py-3 font-medium text-foreground hover:bg-secondary">Explore my profile <span aria-hidden="true">→</span></a>
+      <a href="/resume.pdf" class="rounded-md border border-border bg-card px-5 py-3 font-medium text-foreground hover:bg-secondary">View resume <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </section>
