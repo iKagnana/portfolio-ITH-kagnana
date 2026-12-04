@@ -11,10 +11,10 @@ const { title } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" class="bg-background">
   <head>
     <meta charset="UTF-8" />
-    <meta name="description" content="Portfolio - Développeur Full Stack" />
+    <meta name="description" content="Explore the projects, experience, and profile of Kagnana Ith, an iOS developer and computer science engineering student in Lyon." />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/logo.svg" />
     <meta name="generator" content={Astro.generator} />
@@ -22,7 +22,8 @@ const { title } = Astro.props;
     <ClientRouter />
   </head>
   <body>
-    <PortfolioHeader client:load />
+    <a href="#main-content" class="sr-only fixed left-4 top-4 z-[100] rounded-md bg-primary px-4 py-3 text-primary-foreground focus:not-sr-only">Skip to content</a>
+    <PortfolioHeader />
     <slot />
     <Footer />
   </body>
