@@ -11,27 +11,18 @@ const projectsWithImages = projects.map((project) => ({
 }));
 ---
 
-<Layout title="Tous les projets - Portfolio">
-  <main>
-    <!-- Projects Section -->
-    <section class="py-20 px-6">
-      <div class="container mx-auto">
+<Layout title="Projects | Kagnana Ith">
+  <main id="main-content">
+    <section class="px-4 pb-24 pt-32 md:px-8 md:pt-40 lg:px-16">
+      <div class="mx-auto max-w-6xl">
         <div class="mb-12">
-          <a href="/" class="text-primary hover:underline mb-4 inline-block">
-            ← Go back
-          </a>
-          <h1 class="text-4xl font-bold mb-4">All my projects</h1>
-          <p class="text-muted-foreground">
-            Discover all my technical and creative achievements.
-          </p>
+          <a href="/" class="mb-8 inline-flex min-h-12 items-center text-primary underline-offset-4 hover:underline">← Back to home</a>
+          <p class="mb-3 font-mono text-sm uppercase tracking-widest text-primary">Selected &amp; past work</p>
+          <h1 class="text-4xl font-bold tracking-tight md:text-5xl">All projects</h1>
+          <p class="mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground">A collection of technical and creative projects, from early ideas to finished applications.</p>
         </div>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {
-            projectsWithImages.map((project) => (
-              <ProjectCard {...project} client:load />
-            ))
-          }
+        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {projectsWithImages.map((project) => <ProjectCard {...project} headingLevel={2} />)}
         </div>
       </div>
     </section>

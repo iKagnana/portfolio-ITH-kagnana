@@ -40,8 +40,8 @@ const projectData = {
 ---
 
 <Layout title={`${project.title} - Portfolio`}>
-  <main>
-    <article class="py-20 px-6">
+  <main id="main-content">
+    <article class="px-4 pb-24 pt-32 md:px-8 md:pt-40 lg:px-16">
       <div class="container mx-auto max-w-5xl">
         <!-- Header -->
         <div class="mb-12">
@@ -83,7 +83,7 @@ const projectData = {
           <div class="flex flex-wrap gap-2 mb-6">
             {
               projectData.tags.map((tag) => (
-                <span class="inline-flex items-center justify-center rounded-md border px-2 py-0.5 text-xs font-medium border-transparent bg-secondary text-primary">
+                <span class="inline-flex items-center justify-center rounded-md border px-2 py-1 text-sm font-medium border-transparent bg-secondary text-primary">
                   {tag}
                 </span>
               ))
@@ -211,7 +211,7 @@ const projectData = {
               <div class="flex flex-wrap gap-2">
                 {
                   projectData.technologies.map((tech) => (
-                    <span class="inline-flex items-center justify-center rounded-md border px-2 py-0.5 text-xs font-medium text-foreground hover:bg-accent hover:text-accent-foreground">
+                    <span class="inline-flex items-center justify-center rounded-md border px-2 py-1 text-sm font-medium text-foreground hover:bg-accent hover:text-accent-foreground">
                       {tech}
                     </span>
                   ))
@@ -231,7 +231,7 @@ const projectData = {
                   <div class="rounded-lg overflow-hidden">
                     <img
                       src={image}
-                      alt={`Screenshot ${index + 1}`}
+                      alt={`${projectData.title} screenshot ${index + 1}`}
                       class="w-full h-auto"
                     />
                   </div>
